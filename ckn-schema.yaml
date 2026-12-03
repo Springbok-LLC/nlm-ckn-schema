@@ -865,11 +865,10 @@ slots:
         exact_mappings:
             - biolink:associated_with
 
-    described_in:
+    source:
         description: A relation between a resource and a publication it was derived in whole or in part from.
-        # Placeholder
         exact_mappings:
-            - PROV:describedIn
+            - dcterms:source
 
     has_soma_location:
         description: Relation between a neuron and a material anatomical entity that its soma is part of.
@@ -1758,7 +1757,7 @@ classes:
             - predicate
             - object
 
-    CellSetDatasetDescribedInPublication:
+    CellSetDatasetSourcePublication:
         description: >-
             A relationship between a cell set dataset and the publication that can be used
             as a reference for it.
@@ -1771,7 +1770,7 @@ classes:
             predicate:
                 name: predicate
                 description: A relation between a resource and a publication it was derived in whole or in part from.
-                subproperty_of: described_in
+                subproperty_of: source
             object:
                 name: object
                 description: A document that is the output of a publishing process.
