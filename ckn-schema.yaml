@@ -297,6 +297,7 @@ slots:
             preferred or primary label.
         slot_uri: obo:hasExactSynonym
         range: string
+        multivalued: true
 
     related_synonym:
         description: >-
